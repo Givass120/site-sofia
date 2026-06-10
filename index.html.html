@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Sofia ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Georgia, serif;
+    background: linear-gradient(180deg,#ffcad4,#ffe5ec);
+    color:#4a2c2a;
+    overflow-x:hidden;
+}
+
+/* TELA INICIAL */
+
+#startScreen{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(180deg,#ffcad4,#ffe5ec);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    z-index:9999;
+    transition:opacity .8s ease;
+    padding:20px;
+}
+
+#startScreen h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+#startScreen p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+    max-width:600px;
+}
+
+#startScreen button{
+    background:#ff758f;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:40px;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#startScreen button:hover{
+    transform:scale(1.05);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:750px;
+    font-size:1.3rem;
+    line-height:1.8;
+}
+
+/* GALERIA */
+
+.section{
+    padding:60px 20px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.polaroid{
+    background:white;
+    padding:12px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.polaroid:hover{
+    transform:translateY(-5px);
+}
+
+.polaroid img,
+.polaroid video{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:10px;
+    display:block;
+}
+
+/* CARTA */
+
+.letter{
+    max-width:900px;
+    margin:auto;
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:25px;
+    line-height:1.9;
+    font-size:1.1rem;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.letter h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* RODAPÉ */
+
+footer{
+    text-align:center;
+    padding:60px 20px;
+    font-size:1.3rem;
+}
+
+/* CORAÇÕES */
+
+.hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    animation:float 8s linear forwards;
+}
+
+@keyframes float{
+
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TELA DE ABERTURA -->
+
+<div id="startScreen">
+
+    <h1>❤️ Sofia ❤️</h1>
+
+    <p>
+        Eu preparei algo especial para você...
+    </p>
+
+    <button onclick="startExperience()">
+        Abrir Meu Presente ❤️
+    </button>
+
+</div>
+
+<audio id="music" loop>
+    <source src="tanto-faz.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts" id="hearts"></div>
+
+<!-- CAPA -->
+
+<section class="hero">
+
+    <h1>❤️ Sofia ❤️</h1>
+
+    <p>
+        “Não tivemos um começo marcado por uma data.
+        Tivemos algo melhor: momentos que, sem perceber,
+        se transformaram em uma história que vale a pena viver todos os dias.”
+    </p>
+
+</section>
+
+<!-- GALERIA -->
+
+<section class="section">
+
+<h2 style="text-align:center;margin-bottom:40px;">
+📸 Nossas Memórias
+</h2>
+
+<div class="gallery">
+
+    <div class="polaroid">
+        <img src="IMG_1915.jpeg">
+    </div>
+
+    <div class="polaroid">
+        <video controls preload="metadata">
+            <source src="kiss.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="polaroid">
+        <img src="IMG_2013.jpeg">
+    </div>
+
+    <div class="polaroid">
+        <video controls preload="metadata">
+            <source src="juntos.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="polaroid">
+        <img src="IMG_2041.jpeg">
+    </div>
+
+    <div class="polaroid">
+        <img src="IMG_2082.jpeg">
+    </div>
+
+    <div class="polaroid">
+        <video controls preload="metadata">
+            <source src="love.mp4" type="video/mp4">
+        </video>
+    </div>
+
+</div>
+
+</section>
+
+<!-- CARTA -->
+
+<section class="section">
+
+<div class="letter">
+
+<h2>💌 Para Você</h2>
+
+<p>Sofia,</p>
+
+<p>
+Talvez a gente não tenha uma data exata para marcar o começo de tudo,
+mas eu também nunca precisei de um calendário para perceber o quanto você se tornou importante para mim.
+</p>
+
+<p>
+Entre conversas, risadas, abraços, fotos e momentos simples,
+você foi ocupando um espaço cada vez maior na minha vida.
+E hoje, quando penso nos meus dias mais felizes,
+você está presente em todos eles.
+</p>
+
+<p>
+Cada foto desta página guarda uma lembrança especial.
+Não porque elas sejam perfeitas,
+mas porque mostram a pessoa que faz cada momento valer a pena.
+</p>
+
+<p>
+Obrigado por ser minha companhia,
+minha paz, meu sorriso favorito e alguém que transforma dias comuns em memórias inesquecíveis.
+</p>
+
+<p>
+Se eu pudesse te dar apenas uma coisa,
+seria a capacidade de enxergar você pelos meus olhos,
+para entender o quanto é especial.
+</p>
+
+<p>
+E independente de onde a vida nos leve,
+quero continuar colecionando momentos,
+histórias e fotografias ao seu lado.
+</p>
+
+<p>
+Com todo o meu amor,
+<br><br>
+<strong>Gigi ❤️</strong>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+✨ Eu te amo hoje, amanhã e em todos os dias que vierem. ✨
+</footer>
+
+<script>
+
+function startExperience(){
+
+    const music = document.getElementById("music");
+
+    music.play();
+
+    document.getElementById("startScreen").style.opacity = "0";
+
+    setTimeout(() => {
+
+        document.getElementById("startScreen").style.display = "none";
+
+    }, 800);
+
+}
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+
+    document.getElementById("hearts").appendChild(heart);
+
+    setTimeout(() => {
+
+        heart.remove();
+
+    }, 8000);
+
+}
+
+setInterval(createHeart, 400);
+
+</script>
+
+</body>
+</html>
